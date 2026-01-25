@@ -1,37 +1,27 @@
-# FMI: Français-Minimaliste-International
+# Mascarene Refuge Hypothesis — Stage 01 (S01)
 
-**The Operating System for the Universal Solopreneur.**
+## Abstract
+This repository documents Stage 01 of the Mascarene Refuge Hypothesis: a systems-level proposition that the Mascarene region may function as a partial ecological–human refuge under conditions of prolonged global systemic stress. Stage 01 defines scope, core assumptions, system layers, AI-assisted orchestration, and falsifiability criteria. It does not present proof, deployment plans, or policy prescriptions.
 
-FMI is a high-leverage repository designed to house the technical and linguistic foundations of the **UGC Solopreneur Operating System**. It follows a tiered architecture to maximize momentum and minimize "wheel-rebuilding."
+## Why this exists
+Modern systems are optimized for efficiency rather than resilience. This work asks whether specific geographic regions—under realistic constraints—can sustain long-term human and ecological continuity without reliance on fragile global dependencies.
 
-## 🏗️ The Tiered Architecture
+## What S01 covers
+- A concise core hypothesis and assumptions
+- System layers: ecological, energy, financial, human, and AI
+- AI-assisted orchestration for modeling and stress-testing
+- Explicit falsifiability and validation paths
 
-| Layer | Strategy | Description |
-| :--- | :--- | :--- |
-| **Commodity** | **Never Rebuild** | Core infrastructure (Auth, DB, API) that remains static across projects. |
-| **Leverage** | **Lightly Customize** | Automation engines, AI agent skeletons, and UI templates. |
-| **Signature** | **Where You Create** | The "Core Global" language data, narratives, and unique POV experiments. |
+## What S01 does NOT claim
+- No confirmation or proof
+- No implementation blueprint or operations plan
+- No exclusive or deterministic outcome
 
-## 🌐 The Universal Language (Weighted Minimalist)
+## License & reuse
+This project is published under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Reuse and derivative work are encouraged with attribution.
 
-FMI serves as the primary engine for the **Core Global** language strategy. This framework merges **Semantic Primitives** (simplicity) with **Weighted Majority** sounds (recognizability) to create a lingua franca learnable in a week but familiar on Day 1.
-
-- **Goal:** 150 core roots covering 51% of global recognizability.
-- **Example:** *Bon-Jan* (Friend), *Elek-Sab* (Computer).
-
-## 🤖 Automation & Distribution
-
-The `leverage/automation` directory contains the blueprints for a $0 budget content pipeline:
-- **Azure Triggers:** Automatic detection of raw footage.
-- **Local Agents:** CrewAI/Whisper orchestration for transcription and clipping.
-- **Distribution:** Templates for multi-platform scheduling.
-
-## 🛡️ The 7-Day "Fork & Ship" Rule
-
-This repository is governed by the **7-Day Rule**: If a project within this repo doesn't provide distribution, identity, or proof within 7 days, it must be forked from a template or leveraged from the `leverage/` layer.
-
----
-
-**Author:** Manus AI (on behalf of FrenchyFifth)
-**Status:** Niveau 0 - Stabilization Phase
-**Alignment:** [UGC Solopreneur Command Center](https://www.notion.so/2d8569a29e5081559e8cf9155fe66f2b)
+## How to engage
+- Read the materials
+- Replicate analyses
+- Critique and propose corrections or extensions
+- Fork responsibly; keep S01 focused and discipline scope for later stages
