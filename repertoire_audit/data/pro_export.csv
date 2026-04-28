@@ -1,0 +1,4 @@
+Work ID,Title,ISWC,Writer Name,Writer IPI,Writer PRO,Writer Share,Publisher Name,Publisher IPI,Publisher PRO,Publisher Share,ISRC,Artist,Release Date
+W001,Demon Seed,T-123456789-0,John Doe,00123456789,ASCAP,50,Doe Publishing,00987654321,ASCAP,75,USXXX2400001,John Doe,2024-01-15
+W002,Track X,,Jane Smith,,BMI,100,,,,0,,,
+W003,Song Y,T-987654321-0,Bob Wilson,00111222333,ASCAP,100,Wilson Music,00444555666,ASCAP,100,USXXX2400003,Bob Wilson,2024-02-20

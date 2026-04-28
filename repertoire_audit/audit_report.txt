@@ -1,0 +1,61 @@
+======================================================================
+REPERTOIRE AUDIT REPORT
+Generated: 2026-04-28 12:01:29
+======================================================================
+
+[CRITICAL]
+----------------------------------------------------------------------
+✗ Writer shares ≠ 100%:
+  • "Demon Seed" → writer share = 50.0% (should be 100%)
+
+✗ Publisher shares ≠ 100%:
+  • "Demon Seed" → publisher share = 75.0% (should be 100%)
+
+✗ Missing publishers:
+  • "Track X" → no publisher listed
+  • "Song Z" → no publisher listed
+  • "Demon Seed" → no publisher listed
+  • "New Track" → no publisher listed
+
+✗ Missing writers:
+  • "Demon Seed" → no writer listed
+  • "New Track" → no writer listed
+
+[HIGH]
+----------------------------------------------------------------------
+⚠ Missing ISRC / recordings:
+  • "Track X" → no ISRC linked
+  • "Demon Seed" → no ISRC linked
+  • "Song Z" → no ISRC linked
+
+⚠ In PRO but missing in MLC:
+  • "Track X" → registered in PRO, not found in MLC
+  • "Song Y" → registered in PRO, not found in MLC
+
+⚠ Distributor releases not linked to works:
+  • ISRC: USXXX2400099 (Artist: Unknown Artist) → no matching work in PRO/MLC
+
+[MEDIUM]
+----------------------------------------------------------------------
+• Multiple writers without publisher:
+  • "Song Z" → 2 writer(s), no publisher listed
+
+[ACTION REQUIRED]
+----------------------------------------------------------------------
+💰 Potential orphan money (unmatched MLC records):
+  • "Mystery Song" by Some Artist (ISRC: USXXX2400088) → $125.50 unclaimed
+
+======================================================================
+SUMMARY
+======================================================================
+Critical: 8 | High: 6 | Medium: 1 | Action: 1
+
+📋 Recommended actions:
+  1. Fix incorrect share percentages to total 100%
+  2. Add missing publishers and writers
+  3. Link ISRCs to compositions
+  4. Register missing works in MLC
+  5. Claim orphan money from MLC unmatched records
+
+======================================================================
+End of Report

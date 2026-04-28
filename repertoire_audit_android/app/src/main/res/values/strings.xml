@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Repertoire Audit</string>
+    <string name="import_pro">Import PRO Export</string>
+    <string name="import_mlc">Import MLC Export</string>
+    <string name="import_distro">Import Distributor</string>
+    <string name="run_audit">Run Audit</string>
+    <string name="view_report">View Report</string>
+    <string name="export_report">Export Report</string>
+    <string name="critical">Critical</string>
+    <string name="high">High</string>
+    <string name="medium">Medium</string>
+    <string name="action">Action</string>
+    <string name="no_issues">No issues found!</string>
+    <string name="last_audit">Last audit: %s</string>
+    <string name="works_count">%d works in database</string>
+    <string name="select_csv_file">Select CSV File</string>
+    <string name="file_imported">%s imported successfully</string>
+    <string name="audit_complete">Audit complete</string>
+    <string name="permission_required">Storage permission required to import files</string>
+</resources>
