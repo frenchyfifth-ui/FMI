@@ -1,79 +1,68 @@
 ```
-# Database files
-*.db
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
 
-# Log files
+# Android specific
+*.apk
+*.aar
+*.dex
+local.properties
+.gradle/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+
+# Compiled Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Logs
 *.log
 
-# Temporary files
-*.tmp
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
-# Environment files
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database
+*.db
+*.db-journal
+
+# Coverage
 .coverage
 coverage/
 htmlcov/
 
-# Build and distribution artifacts
-dist/
-build/
-*.egg-info/
-.eggs/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Backup files
+# Temporary files
+*.tmp
 *~
-*.bak
-*.swp
-*.swo
-
-# IDE specific
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage*
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
