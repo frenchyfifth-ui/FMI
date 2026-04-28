@@ -1,68 +1,46 @@
 ```
+# Compressed files
+*.zip
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Dependencies
 node_modules/
 .venv/
 venv/
 __pycache__/
-*.egg-info/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
 .gradle/
 
-# Android specific
-*.apk
-*.aar
-*.dex
-local.properties
-.gradle/
-.idea/
-*.iml
-captures/
-.externalNativeBuild/
-.cxx/
-build/
-
-# Compiled Python
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-*.so
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Environment variables
-.env
-.env.local
-*.env.*
-
-# IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Database
-*.db
-*.db-journal
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
-*~
+
+# System
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 ```
